@@ -1,0 +1,498 @@
+body {
+    background: linear-gradient(to right, #FDE9E0, #EBC6F4);
+    margin: 0;
+    padding: 0;
+    opacity: 1;
+    transition: opacity 0.4s ease;
+}
+
+/* Transição suave entre páginas */
+/* Quando o JS aplica esta classe, a página vai sumindo */
+body.fade-out {
+  opacity: 0;
+}
+
+/* Evita flash branco enquanto carrega */
+body.preload {
+  opacity: 0;
+}
+
+
+/*PAGINA INICIAL*/
+.efeito-brilho {
+  position: relative;
+  display: inline-block;
+}
+
+.imagem-mulher {
+  display: block;
+  width: 900px;
+  height: auto;
+  position: relative;
+  z-index: 1;
+}
+
+#brilhos {
+  position: absolute;
+  top: 100px;
+  left: 100px;
+  width: 70%;
+  height: auto;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.centro {
+    max-width: 500px;
+    position: absolute;
+    top: 280px;
+    left: 800px;
+    text-align: center;
+}
+
+.sobrenosbtn {
+  display: block;
+  width: 200px;
+  text-align: center;    /* centraliza o texto */
+  padding: 10px 0;  
+  background-color: #AD49E1; /* cor de fundo */
+  color: #000;          /* cor do texto */
+  text-decoration: none;
+  font-size: 30px;
+  font-family: 'Roboto Mono', monospace;
+  border-radius: 6px;
+  position: absolute;
+  top: 430px;
+  left: 145px;
+}
+
+.sobrenosbtn:hover {
+  background-color: white;
+}
+
+.menu {
+  max-width: 500px;
+  list-style: none;  /* remove as bolinhas */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;         /* espaço entre os itens */
+  padding: 0;
+  position: absolute;
+  top: 320px;;
+  right: 300px;
+}
+
+.botao-menu {
+  display: flex;
+  align-items: center;       /* alinha verticalmente */
+  justify-content: center;   /* centraliza horizontalmente */
+  gap: 10px;                 /* espaço entre ícone e texto */
+  width: 200px;
+  padding: 10px;
+  background-color: white;
+  color: #000;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 8px;
+  font-family: 'Roboto Mono', monospace;
+}
+
+.icon {
+  width: 50px;
+  height: auto;
+}
+
+.botao-menu:hover {
+  background-color: #AD49E1;
+}
+
+.titulo {
+    font-family: 'Playfair Display', serif;
+    font-size: 100px;
+    color: #000;
+    margin: 0 0 10px 0;
+}
+
+
+.subtitulo {
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #000;
+    margin: 0 0 20px 0;
+    font-family: 'Roboto Mono', monospace;
+}
+
+
+.descricao {
+    font-size: 30px;
+    line-height: 1.6;
+    color: #000;
+    margin-bottom: 30px;
+    font-family: 'Roboto Mono', monospace;
+}
+
+h2 {
+  font-size: 100px;
+  font-family: 'Playfair Display', serif;
+}
+
+h1 {
+  font-family: 'Roboto Mono', monospace;
+}
+
+/*BOTÃO VOLTAR*/
+
+.botao-voltar {
+  padding: 10px 20px;
+  background-color: #6a0dad; /* cor de fundo */
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  border-radius: 8px;
+  transition: background 0.3s;
+  position: absolute;
+  right: 250px;
+  margin-top: 20px;
+  font-family: 'Roboto Mono', monospace;
+  text-transform: uppercase;
+}
+
+.botao-voltar:hover {
+  background-color: #AD49E1;
+}
+
+/*CABEÇALHO*/
+.faixa-topo {
+  background-color: #AD49E1;
+  text-align: center;
+  padding: 35px;
+  color: #000;
+  font-size: 24px;
+  font-family: 'Roboto Mono', monospace;
+}
+/*RODAPÉ*/
+.rodape {
+  justify-content: center;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.logo-rodape {
+  width: 150px;
+  height: auto;
+}
+
+/*SOBRE NÓS*/
+.sobre-nos {
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.sobre-container {
+  display: flex;           /* coloca os elementos lado a lado */
+  align-items: center;     /* centraliza verticalmente */
+  justify-content: center; /* centraliza no meio da tela */
+  gap: 50px; 
+  width: 70%;
+  margin: 0 auto;
+  padding: 5px 0;
+}
+
+.sobre-container p {       
+  text-align: justify;
+  font-size: 26px;
+  font-family: 'Roboto Mono', monospace;
+  width: 500px;
+  text-transform: uppercase;
+}
+
+.imgsobrenos {
+  width: 500px;
+}
+
+.texto-container p {
+  text-align: justify;
+  font-size: 26px;
+  font-family: 'Roboto Mono', monospace;
+  width: 1060px;
+  margin: 0 auto;
+}
+
+
+/*TABELAS*/
+.tbesquerda {
+  border-collapse: collapse;
+  width: 100%;
+  color: #cba3ff;
+  text-align: center;
+  width:70%;
+  font-family: 'Roboto Mono', monospace;
+  margin: 0 auto;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  text-transform: uppercase;
+}
+
+.tbdireita {
+  border-collapse: collapse;
+  width: 100%;
+  color: purple;
+  text-align: center;
+  font-family: 'Roboto Mono', monospace;
+  width:70%;
+  margin: 0 auto;
+  margin-bottom: 30px; /* espaço abaixo da tabela */
+  margin-top: 30px;
+  text-transform: uppercase;
+}
+
+th, td {
+  border: 5px solid #cba3ff;
+  padding: 15px;
+  color: #000;
+  vertical-align:top;
+}
+
+th {
+  background: #7d0f7c;
+  color: white;
+}
+
+.img-tabela {
+  width: 150px;
+  height: auto;
+}
+
+caption {
+  text-align: center;
+  background: #cba3ff;
+  color:#000;
+  padding: 16px;
+  font-weight:700;
+  font-size:35px;
+}
+
+/*PRODUTOS*/
+.produtos {
+  padding: 15px;
+  text-align: center;
+  width: 80%;
+  margin: 0 auto;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.produtos h2 {
+  font-size: 40px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 0px;
+  background-color: #7d0f7c;
+  padding: 15px;
+  font-family: 'Roboto Mono', monospace;
+  text-decoration: none;
+}
+
+.produtos-container {
+  display: flex;
+  justify-content: center;  /* centraliza os itens */
+  flex-wrap: wrap;          /* quebra linha se faltar espaço */
+  gap: 25px;
+  background-color: #cba3ff;
+  width: 100%;
+  padding: 20px 0;              /* espaço entre os produtos */
+}
+
+.produto {
+  background-color: #fef6f2; /* cor de fundo das caixinhas */
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 250px;             /* largura fixa */
+  text-align: center;
+  font-family: 'Roboto Mono', monospace;
+  border-radius: 10px;
+}
+
+.produto img {
+  max-width: 100%;
+  height: auto;
+}
+
+.produto p {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.mensagem{
+  font-family: 'Roboto Mono', monospace;
+  color: black;
+  font-size: 30px;
+}
+
+/*HÁBITOS*/
+.habitos {
+  text-align: center;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.habitos-container {
+  display: flex;
+  justify-content: center;  /* centraliza os itens */
+  flex-wrap: wrap;          /* quebra linha se faltar espaço */
+  gap: 20px;
+  padding: 20px 0;              /* espaço entre os produtos */
+}
+
+.habito {
+  background-color: #cba3ff; /* cor de fundo das caixinhas */
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 300px;
+  height: 450px;
+  text-align: center;
+  font-family: 'Roboto Mono', monospace;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+
+.habito img {
+  max-width: 70%;
+  height: auto;
+}
+
+/*FORMULÁRIO*/
+.contato {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #cba3ff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+.contato form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contato label {
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.contato input,
+.contato textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.botao-simulacao {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #6c63ff;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.botao-simulacao:hover {
+  background: #574bdb;
+}
+
+.agradecimento {
+  font-family: 'Roboto Mono', monospace;
+  text-align: center;
+  text-transform: uppercase;
+  color: #7d0f7c;
+}
+
+/* Animação de entrada */
+.fade-element {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: subir 1s ease forwards;
+}
+
+@keyframes subir {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Efeito de aparecer ao rolar */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.scroll-reveal.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Estilo para a mensagem exibida na simulação */
+#mostrar {
+  font-size: 30px;  
+  line-height: 1.6;  
+  color: #3c0a54; 
+  text-align: center; 
+  white-space: pre-line;        /* mantém as quebras de linha do \n */
+  font-weight: 500; 
+  margin: 40px auto; 
+  max-width: 800px;             
+  background-color: #fdf5ff;    
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(168, 76, 196, 0.1);
+}
+
+/*  Mensagem de boas-vindas suave */
+.mensagem-boasvindas {
+  position: fixed;
+  top: 25px;
+  right: 25px;
+  background-color: #a84cc4;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(168, 76, 196, 0.4);
+  font-size: 18px;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.6s ease;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+/* Quando aparece */
+.mensagem-boasvindas.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/*  Efeito de expansão nos hábitos */
+.habito {
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.habito.expandido {
+  transform: scale(1.1);
+  background-color: #f9ebff;
+  box-shadow: 0 0 25px rgba(168, 76, 196, 0.5);
+  z-index: 10;
+  transition: all 0.4s ease;
+  border: 3px solid #ad49e1;
+}

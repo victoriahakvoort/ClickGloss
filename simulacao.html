@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mensagem enviada</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="faixa-topo fade-element">
+    <h1>OBRIGADO PELO CONTATO 💜</h1>
+  </header>
+
+  <main class="resultado fade-element">
+    <p id="mostrar"></p>
+    <a href="index.html" class="botao-voltar fade-element">⬅ Voltar</a>
+  </main>
+
+  <footer class="rodape fade-element">
+    <img src="FOTOS/ClickGloss Logo.png" alt="logo" class="logo-rodape">
+  </footer>
+
+  <script>
+    // recuperando dados do localStorage
+    const nome = localStorage.getItem("nome");
+    const email = localStorage.getItem("email");
+    const mensagem = localStorage.getItem("mensagem");
+
+    const mostrar = document.getElementById("mostrar");
+
+    if (nome && email && mensagem) {
+      mostrar.innerText =
+        `Olá ${nome}! 😊\nRecebemos sua mensagem:\n"${mensagem}"\nEntraremos em contato pelo e-mail ${email}.`;
+    } else {
+      mostrar.innerText = "Nenhum dado encontrado. Tente novamente!";
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fale Conosco</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    input, textarea {
+      border: 2px solid #ccc;
+      border-radius: 6px;
+      padding: 10px;
+      font-size: 16px;
+      font-family: inherit;
+      transition: 0.2s ease-in-out;
+    }
+
+    /* Efeito de foco */
+    input:focus, textarea:focus {
+      outline: none;
+      border: 2px solid #a84cc4;
+      box-shadow: 0 0 8px rgba(168, 76, 196, 0.4);
+    }
+
+    /* Botão Enviar */
+    .botao-simulacao {
+      background-color: #a84cc4;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .botao-simulacao:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 10px rgba(168, 76, 196, 0.5);
+    }
+
+    /* Mensagem de sucesso */
+    #mensagem-sucesso {
+      display: none;
+      color: green;
+      font-weight: bold;
+      margin-top: 10px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="faixa-topo fade-element">
+    <h1>ENTRE EM CONTATO</h1>
+    <h6>TEM ALGUMA DÚVIDA OU SUGESTÃO?
+      PREENCHA O FORMULÁRIO COM OS DADOS
+      CORRETOS E ENVIE SUA MENSAGEM:
+    </h6>
+  </header>
+
+  <section class="contato fade-element">
+    <form id="meuForm">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+
+      <button onclick="alert('Olá, quando clicar em OK, você estará entrando em contato conosco e, se estiver tudo certo, exibirá um retorno de sucesso na tela. 😊')" type="submit" class="botao-simulacao">Enviar</button>
+
+      <!-- Mensagem de sucesso -->
+      <p id="mensagem-sucesso">✅ Mensagem enviada com sucesso!</p>
+    </form>
+  </section>
+
+  <div>
+    <a href="index.html" onclick="alert('Ei! Você irá retornar à página inicial sem nos enviar sua mensagem 😊')" class="botao-voltar">⬅ Voltar</a>
+  </div>
+
+  <footer class="rodape">
+    <img src="FOTOS/ClickGloss Logo.png" alt="logo" class="logo-rodape">
+  </footer>
+
+  <script>
+    const form = document.getElementById("meuForm");
+    const msgSucesso = document.getElementById("mensagem-sucesso");
+    const nome = document.getElementById("nome");
+    const email = document.getElementById("email");
+    const mensagem = document.getElementById("mensagem");
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault(); // impede envio tradicional
+
+      let valido = true;
+      const campos = [nome, email, mensagem];
+
+      // Validação visual simples
+      campos.forEach(campo => {
+        if (campo.value.trim() === "") {
+          campo.style.border = "2px solid red";
+          valido = false;
+        } else {
+          campo.style.border = "2px solid green";
+        }
+      });
+
+      if (valido) {
+        // salva os dados no localStorage
+        localStorage.setItem("nome", nome.value);
+        localStorage.setItem("email", email.value);
+        localStorage.setItem("mensagem", mensagem.value);
+
+        // mostra mensagem visual
+        msgSucesso.style.display = "block";
+
+        // redireciona após 2 segundos
+        setTimeout(() => {
+          window.location.href = "simulacao.html";
+        }, 2000);
+      }
+    });
+  </script>
+
+</body>
+</html>
