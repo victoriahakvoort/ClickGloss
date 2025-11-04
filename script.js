@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", () => {
     vel: Math.random() * 0.03 + 0.01
   }));
 
-  let hue = 1500;
+  let hue = 300;
   canvas.addEventListener("mousemove", e => {
     const xPercent = e.offsetX / canvas.width;
     hue = 260 + xPercent * 100;
